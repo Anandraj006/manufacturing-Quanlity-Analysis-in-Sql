@@ -1,0 +1,8 @@
+machine_id,machine_name,department_id,machine_type,install_year,max_operating_temp_c
+MCH-A1,Haas VF-2SS CNC,DEPT-01,CNC Mill,2022,85.0
+MCH-A2,DMG Mori NLX 2500,DEPT-01,CNC Turning,2020,90.0
+MCH-B1,Buhler Carat 140,DEPT-02,High-Pressure Die Cast,2019,110.0
+MCH-B2,Frech DAK 450,DEPT-02,Cold Chamber Die Cast,2023,105.0
+MCH-C1,Automated Powder Line 1,DEPT-03,Electrostatic Coating,2021,75.0
+MCH-D1,Robotic Assembly Cell 1,DEPT-04,6-Axis Assembly Robot,2024,65.0
+MCH-D2,Torque & Press Station 2,DEPT-04,Servo Press,2021,70.0

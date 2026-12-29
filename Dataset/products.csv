@@ -1,0 +1,6 @@
+product_id,product_name,product_category,unit_manufacturing_cost_inr,target_cycle_time_sec
+PRD-101,Precision Shaft Assembly,Powertrain,1450.0,12.5
+PRD-102,Hydraulic Valve Body,Hydraulics,2100.0,18.0
+PRD-103,CNC Aluminum Housing,Structural,1850.0,15.2
+PRD-104,Industrial Gear Wheel,Transmission,1620.0,14.0
+PRD-105,Sensor Mounting Bracket,Electronics,680.0,6.5

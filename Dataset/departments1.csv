@@ -1,0 +1,5 @@
+department_id,department_name,plant_location,supervisor_name
+DEPT-01,CNC Machining,Block A - North,Rajesh Kumar
+DEPT-02,Die Casting,Block B - Foundry,Suresh Menon
+DEPT-03,Surface Finishing,Block C - Coating,Priya Nair
+DEPT-04,Final Assembly,Block D - Integration,Karthik Subramanian

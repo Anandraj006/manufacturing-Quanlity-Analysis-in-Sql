@@ -1,0 +1,8 @@
+defect_code,defect_name,defect_category,severity,base_scrap_cost_inr,is_reworkable
+DEF-01,Dimensional Out-of-Tolerance,Geometry,Critical,450.0,True
+DEF-02,Surface Scratch / Burr,Cosmetic,Minor,120.0,True
+DEF-03,Porosity / Blowhole,Metallurgical,Critical,600.0,False
+DEF-04,Improper Coating Thickness,Surface,Major,210.0,True
+DEF-05,Thread Stripping / Misalignment,Mechanical,Major,280.0,True
+DEF-06,Incomplete Assembly / Loose Fastener,Assembly,Major,190.0,True
+DEF-07,Material Crack / Warpage,Structural,Critical,750.0,False
